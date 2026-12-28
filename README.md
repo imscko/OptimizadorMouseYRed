@@ -9,6 +9,14 @@ Herramienta todo-en-uno con interfaz gráfica (**`OptimizadorMouseYRed.exe`**) y
 
 ---
 
+## 🎯 ¿Qué problemas soluciona?
+
+- **Inestabilidad en mouse de 8000 Hz:** Reduce micro-cortes y stutter provocados por altas tasas de sondeo en Windows.
+- **Latencia en red Ethernet:** Optimiza el adaptador de red para gaming competitivo y menor ping/jitter.
+- **Tweaks seguros y reversibles:** A diferencia de optimizadores agresivos sin marcha atrás, cada ajuste incluye su script para revertir Windows a su estado original.
+
+---
+
 ## ✨ Características Principales
 
 - **Interfaz gráfica en C# (WinForms)**: `OptimizadorMouseYRed.exe` lista para ejecutar.
