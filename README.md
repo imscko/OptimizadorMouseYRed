@@ -52,8 +52,8 @@ Herramienta todo-en-uno con interfaz gráfica (**`OptimizadorMouseYRed.exe`**) y
 
 Si esta herramienta mejoró la respuesta de tu mouse o tu ping en juegos, puedes apoyar su desarrollo:
 
-- ☕ **Ko-fi**: `https://ko-fi.com/TU_USUARIO` *(reemplaza con tu enlace)*
-- 💳 **PayPal**: `https://paypal.me/TU_USUARIO` *(reemplaza con tu enlace)*
+- [![Donar con PayPal](https://img.shields.io/badge/PayPal-Donar%20con%20PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=EJV2WGUVFABBU)
+- 💳 **Enlace directo de PayPal**: [Apoyar con una donación](https://www.paypal.com/donate/?hosted_button_id=EJV2WGUVFABBU)
 - ⭐ **GitHub**: ¡Deja una estrella en el repositorio!
 
 ---
